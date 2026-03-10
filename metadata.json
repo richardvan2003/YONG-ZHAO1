@@ -1,0 +1,8 @@
+{
+  "name": "Copy of AOHC // GEX COMMAND PRO",
+  "description": "專業級標普 500 指數期权 GEX 結構分析終端，專為資深交易者打造的高清晰戰略指揮沙盤。",
+  "requestFramePermissions": [
+    "camera",
+    "display-capture"
+  ]
+}
